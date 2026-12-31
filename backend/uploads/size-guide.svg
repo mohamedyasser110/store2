@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860">
+  <rect width="720" height="860" fill="#ffffff"/>
+  <rect y="0" width="720" height="150" fill="#1c1917"/>
+  <text x="360" y="72" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#f5f3ef" letter-spacing="2">SIZE GUIDE</text>
+  <text x="360" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#bcb4a4" letter-spacing="6">MEASUREMENTS IN CM</text>
+
+  <text x="360" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#78716c">Measure your chest, waist and hips, then match the closest size.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="60" y="270" width="600" height="54" fill="#f6f4ef"/>
+    <rect x="60" y="270" width="600" height="54" fill="none" stroke="#d9d5cc" stroke-width="1.5"/>
+    <text x="175" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#1c1917" letter-spacing="3">SIZE</text>
+    <text x="380" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#1c1917" letter-spacing="2">CHEST</text>
+    <text x="585" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#1c1917" letter-spacing="2">WAIST</text>
+
+    <rect x="60" y="324" width="600" height="62" fill="#ffffff"/>
+    <rect x="60" y="324" width="600" height="62" fill="none" stroke="#d9d5cc" stroke-width="1.5"/>
+    <text x="175" y="363" text-anchor="middle" font-size="22" font-weight="700" fill="#a18a64">S</text>
+    <text x="380" y="363" text-anchor="middle" font-size="16" fill="#1c1917">86–91</text>
+    <text x="585" y="363" text-anchor="middle" font-size="16" fill="#1c1917">66–71</text>
+
+    <rect x="60" y="386" width="600" height="62" fill="#faf9f6"/>
+    <rect x="60" y="386" width="600" height="62" fill="none" stroke="#d9d5cc" stroke-width="1.5"/>
+    <text x="175" y="425" text-anchor="middle" font-size="22" font-weight="700" fill="#a18a64">M</text>
+    <text x="380" y="425" text-anchor="middle" font-size="16" fill="#1c1917">92–97</text>
+    <text x="585" y="425" text-anchor="middle" font-size="16" fill="#1c1917">72–77</text>
+
+    <rect x="60" y="448" width="600" height="62" fill="#ffffff"/>
+    <rect x="60" y="448" width="600" height="62" fill="none" stroke="#d9d5cc" stroke-width="1.5"/>
+    <text x="175" y="487" text-anchor="middle" font-size="22" font-weight="700" fill="#a18a64">L</text>
+    <text x="380" y="487" text-anchor="middle" font-size="16" fill="#1c1917">98–104</text>
+    <text x="585" y="487" text-anchor="middle" font-size="16" fill="#1c1917">78–84</text>
+
+    <rect x="60" y="510" width="600" height="62" fill="#faf9f6"/>
+    <rect x="60" y="510" width="600" height="62" fill="none" stroke="#d9d5cc" stroke-width="1.5"/>
+    <text x="175" y="549" text-anchor="middle" font-size="22" font-weight="700" fill="#a18a64">XL</text>
+    <text x="380" y="549" text-anchor="middle" font-size="16" fill="#1c1917">105–112</text>
+    <text x="585" y="549" text-anchor="middle" font-size="16" fill="#1c1917">85–92</text>
+  </g>
+
+  <text x="360" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#78716c">When between two sizes, we recommend sizing up for a relaxed fit.</text>
+
+  <rect x="160" y="706" width="400" height="54" rx="27" fill="#1c1917"/>
+  <text x="360" y="739" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f5f3ef" letter-spacing="4">NEED HELP? CONTACT US</text>
+</svg>

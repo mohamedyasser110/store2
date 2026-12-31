@@ -1,0 +1,32 @@
+/* ================================================================
+   Classic Theme — Design Tokens
+   Colors, fonts, spacing kept in ONE place for this theme.
+   Components reference these variables only.
+   ================================================================ */
+
+:root {
+  /* --- background --- */
+  --c-bg:        #fffafc;
+  --c-bg-soft:   #fff0f5;
+  --c-bg-inverse: #a32f61;
+
+  /* --- text --- */
+  --c-ink:       #4a1f33;
+  --c-muted:     #a2697f;
+  --c-soft:      #d98bad;
+  --c-faint:     #dfa0bb;
+  --c-on-inverse: #fff6fa;
+
+  /* --- borders --- */
+  --c-line:      #ffd7e5;
+  --c-line-inverse: rgba(255, 255, 255, 0.32);
+
+  /* --- accent --- */
+  --c-accent:    #e0518a;
+  --c-accent-dk: #c93b74;
+  --c-accent-light: #ffffff;
+
+  /* --- typography --- */
+  --c-sans:      var(--font-marker), var(--font-classic-sans), -apple-system, "Segoe UI", system-ui, sans-serif;
+  --c-serif:     var(--font-marker), var(--font-classic-serif), Georgia, "Times New Roman", serif;
+}
